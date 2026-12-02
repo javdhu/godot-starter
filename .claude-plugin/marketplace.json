@@ -1,0 +1,5 @@
+{
+  "name": "godot-starter",
+  "owner": {"name": "Javed"},
+  "plugins": [{"name": "godot", "source": "./plugin", "description": "Godot nightly agent tooling (gda)"}]
+}

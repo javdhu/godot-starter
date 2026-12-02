@@ -1,0 +1,6 @@
+#!/bin/sh
+# gda: agent tooling for Godot. Resolves its own repo so a symlink in ~/.local/bin works.
+here=$(cd "$(dirname "$(readlink -f "$0")")/.." && pwd)
+py="$here/tools/gda/.venv/bin/python"
+[ -x "$py" ] || py=python3
+PYTHONPATH="$here/tools/gda${PYTHONPATH:+:$PYTHONPATH}" exec "$py" -m gda.cli "$@"

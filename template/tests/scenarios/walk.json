@@ -1,0 +1,70 @@
+{
+  "description": "Player lands, walks forward into the steps, jumps and lands again; no errors; perf within budget.",
+  "seed": 1,
+  "fps": 60,
+  "frames": 180,
+  "steps": [
+    {
+      "at": 10,
+      "shot": "start"
+    },
+    {
+      "at": 20,
+      "event": {
+        "type": "action",
+        "name": "move_forward",
+        "frames": 60
+      }
+    },
+    {
+      "at": 90,
+      "event": {
+        "type": "action",
+        "name": "jump",
+        "frames": 2
+      }
+    },
+    {
+      "at": 100,
+      "eval": "scene.get_node('Player').global_position"
+    },
+    {
+      "at": 170,
+      "shot": "end"
+    }
+  ],
+  "asserts": [
+    {
+      "at": 40,
+      "expr": "scene.get_node('Player').is_on_floor()",
+      "msg": "player falls from spawn and lands"
+    },
+    {
+      "at": 85,
+      "expr": "scene.get_node('Player').global_position.z < -3.0",
+      "msg": "move_forward moves player along -Z"
+    },
+    {
+      "at": 100,
+      "expr": "scene.get_node('Player').global_position.y > 0.4",
+      "msg": "jump leaves the ground"
+    },
+    {
+      "at": 175,
+      "expr": "scene.get_node('Player').is_on_floor()",
+      "msg": "player lands"
+    }
+  ],
+  "budgets": {
+    "default": {
+      "frame_ms_p95": 16.7,
+      "draw_calls_max": 500,
+      "nodes_max": 200,
+      "orphans_max": 0
+    },
+    "linux": {
+      "frame_ms_p95": 33.0
+    }
+  },
+  "budgets_note": "linux frame_ms runs under Xvfb on a headless Linux GPU host, which adds a per-frame CPU readback for presentation"
+}

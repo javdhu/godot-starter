@@ -1,0 +1,172 @@
+[
+ {
+  "q": "wait one second before continuing",
+  "any": [
+   "api:SceneTree.method:create_timer"
+  ]
+ },
+ {
+  "q": "move character and slide along walls",
+  "any": [
+   "api:CharacterBody3D.method:move_and_slide",
+   "api:CharacterBody2D.method:move_and_slide"
+  ]
+ },
+ {
+  "q": "instantiate a packed scene",
+  "any": [
+   "api:PackedScene.method:instantiate"
+  ]
+ },
+ {
+  "q": "load a resource in a background thread",
+  "any": [
+   "api:ResourceLoader.method:load_threaded_request"
+  ]
+ },
+ {
+  "q": "save game data to a file",
+  "any": [
+   "api:FileAccess.method:open",
+   "api:FileAccess",
+   "manual:tutorials/io/saving_games.rst"
+  ]
+ },
+ {
+  "q": "tween a property smoothly",
+  "any": [
+   "api:Tween.method:tween_property",
+   "api:Node.method:create_tween"
+  ]
+ },
+ {
+  "q": "raycast from the camera to the mouse",
+  "any": [
+   "api:Camera3D.method:project_ray_normal",
+   "api:Camera3D.method:project_ray_origin",
+   "api:PhysicsDirectSpaceState3D.method:intersect_ray",
+   "manual:tutorials/physics/ray-casting.rst"
+  ]
+ },
+ {
+  "q": "detect when a body enters an area",
+  "any": [
+   "api:Area3D.signal:body_entered",
+   "api:Area2D.signal:body_entered"
+  ]
+ },
+ {
+  "q": "play a sound effect",
+  "any": [
+   "api:AudioStreamPlayer.method:play",
+   "api:AudioStreamPlayer",
+   "api:AudioStreamPlayer3D"
+  ]
+ },
+ {
+  "q": "navigation agent path to target",
+  "any": [
+   "api:NavigationAgent3D.member:target_position",
+   "api:NavigationAgent3D",
+   "api:NavigationAgent3D.method:get_next_path_position"
+  ]
+ },
+ {
+  "q": "await a signal with timeout",
+  "any": [
+   "api:AwaitTweener.method:set_timeout",
+   "api:AwaitTweener"
+  ]
+ },
+ {
+  "q": "area light neon tube",
+  "any": [
+   "api:AreaLight3D"
+  ]
+ },
+ {
+  "q": "custom logger to capture errors",
+  "any": [
+   "api:Logger",
+   "api:OS.method:add_logger"
+  ]
+ },
+ {
+  "q": "yield replacement godot 4",
+  "any": [
+   "note:godot4-traps#1"
+  ]
+ },
+ {
+  "q": "script uid files",
+  "any": [
+   "note:godot4-traps#2"
+  ]
+ },
+ {
+  "q": "jolt determinism across platforms",
+  "any": [
+   "note:godot4-traps#6"
+  ]
+ },
+ {
+  "q": "export variable range hint",
+  "any": [
+   "api:@GDScript.annotation:@export_range"
+  ]
+ },
+ {
+  "q": "multiplayer rpc annotation",
+  "any": [
+   "api:@GDScript.annotation:@rpc"
+  ]
+ },
+ {
+  "q": "shader uniform from gdscript",
+  "any": [
+   "api:ShaderMaterial.method:set_shader_parameter"
+  ]
+ },
+ {
+  "q": "change scene to file",
+  "any": [
+   "api:SceneTree.method:change_scene_to_file"
+  ]
+ },
+ {
+  "q": "get input direction vector",
+  "any": [
+   "api:Input.method:get_vector"
+  ]
+ },
+ {
+  "q": "procedural mesh surface tool",
+  "any": [
+   "api:SurfaceTool",
+   "api:ArrayMesh.method:add_surface_from_arrays"
+  ]
+ },
+ {
+  "q": "texture streaming 4.8",
+  "any": [
+   "api:ProjectSettings.member:rendering/textures/streaming/enabled",
+   "api:TextureStreaming",
+   "blog:dev-snapshot-godot-4-8-dev-5"
+  ]
+ },
+ {
+  "q": "label resize font to fit",
+  "any": [
+   "api:Label",
+   "api:Label.member:resize_font_to_fit",
+   "blog:dev-snapshot-godot-4-8-dev-4"
+  ]
+ },
+ {
+  "q": "multimesh thousands of instances",
+  "any": [
+   "api:MultiMesh",
+   "api:MultiMeshInstance3D"
+  ]
+ }
+]

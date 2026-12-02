@@ -1,0 +1,18 @@
+{
+  "name": "godot",
+  "displayName": "Godot (gda)",
+  "version": "0.2.0",
+  "description": "Godot nightly tooling for agents: pinned API knowledgebase, GDScript LSP diagnostics after every edit, scenario tests, frame capture, live game bridge, owned-asset search.",
+  "author": {"name": "Javed"},
+  "lspServers": {
+    "gdscript": {
+      "command": "gda",
+      "args": ["lsp"],
+      "extensionToLanguage": {".gd": "gdscript"},
+      "startupTimeout": 60000
+    }
+  },
+  "mcpServers": {
+    "godot": {"command": "gda", "args": ["mcp"]}
+  }
+}
